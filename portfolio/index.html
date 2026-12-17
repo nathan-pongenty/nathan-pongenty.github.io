@@ -1391,13 +1391,13 @@ var TK={};TOOLS.forEach(function(g){g[1].forEach(function(t){TK[t[1]]=t[0]})});
 function toolChip(f){var k=TK[f];return '<span class="tchip">'+(k?'<img src="logos/'+k+'.png" alt="">':'')+f+'</span>'}
 /* ================= À REMPLIR ================= */
 var TRACKS=[
+  {src:"prods/project-61.mp3",title:"Lierre",dur:"2:51"},
   {src:"prods/project-49.mp3",title:"Halo",dur:"3:34"},
   {src:"prods/project-39.mp3",title:"Néon froid",dur:"1:59"},
   {src:"prods/untitled-1.mp3",title:"Zéro frein",dur:"2:38"},
   {src:"prods/project-32.mp3",title:"Apesanteur",dur:"0:31"},
   {src:"prods/lacrimosa.mp3",title:"Lacrimosa",dur:"1:06"},
-  {src:"prods/magnolia.mp3",title:"Magnolia",dur:"0:38"},
-  {src:"prods/project-61.mp3",title:"Lierre",dur:"2:51"}
+  {src:"prods/magnolia.mp3",title:"Magnolia",dur:"0:38"}
 ];
 var CONTACT={email:"nathan.pongenty@gmail.com",instagram:"",soundcloud:"",linkedin:"https://www.linkedin.com/in/nathan-pongenty-7b80a73ba",behance:""};
 var PROJECTS=[
@@ -1419,13 +1419,13 @@ var PROJECTS=[
    blurb:"Deux fleurs, deux pochettes de disque. Dahlia Lacrimosa pleure sur du papier vieilli, Magnolia brille dans le noir.",
    feat:["Photoshop","FL Studio"],brief:"",role:"",result:"",
    chapters:[
-    {title:"Dahlia Lacrimosa",col:"#3e4a3a",acc:"#f0dfa0",trk:4,sleeve:"dahlia-pochette.jpg",disc:{splat:["rgba(185,32,40,.88)","rgba(225,85,90,.7)"],label:"#3d1013"},
+    {title:"Dahlia Lacrimosa",col:"#3e4a3a",acc:"#f0dfa0",trk:5,sleeve:"dahlia-pochette.jpg",disc:{splat:["rgba(185,32,40,.88)","rgba(225,85,90,.7)"],label:"#3d1013"},
      blurb:"La pochette de ma prod Lacrimosa : un dahlia qui pleure du sang sur du papier vieilli.",
      info:[["L'idée","Un dahlia dessiné comme dans un vieux livre de botanique, qui pleure du sang. On offre des fleurs pour faire plaisir, mais une fleur cueillie commence déjà à mourir. Lacrimosa vient du latin lacrima, la larme. C'est aussi un passage du Requiem, la messe qu'on chante pour les morts : « Lacrimosa dies illa », ce jour plein de larmes. Mon dahlia pleure le jour où on l'a coupé, comme un requiem pour les fleurs coupées. Sur l'affiche, j'ai écrit : « Ne cueille pas ce qui te regarde »."],
            ["La prod","Ça commence calme, comme une balade, mais on sent déjà que quelque chose cloche. Puis la prod devient agressive, comme la fleur avec ses yeux et son sang."],
            ["Mon rôle","Les montages, les effets et la typo sur Photoshop, puis les mockups. La prod est faite sur FL Studio."]],
      gallery:[{src:"dahlia-affiche.jpg",cap:"l'affiche"},{src:"dahlia-pochette.jpg",cap:"la pochette"},{src:"dahlia-tee.jpg",cap:"le tee-shirt, devant et dos"},{src:"dahlia-vinyle.jpg",cap:"le vinyle rouge éclaboussé"}]},
-    {title:"Magnolia",col:"#2e2560",acc:"#59ff7a",trk:5,sleeve:"magnolia-pochette.jpg",disc:{splat:["rgba(60,220,90,.88)","rgba(130,255,150,.7)"],label:"#3ee05c"},
+    {title:"Magnolia",col:"#2e2560",acc:"#59ff7a",trk:6,sleeve:"magnolia-pochette.jpg",disc:{splat:["rgba(60,220,90,.88)","rgba(130,255,150,.7)"],label:"#3ee05c"},
      blurb:"La deuxième pochette : un magnolia qui brille dans le noir, avec sa prod à lui.",
      info:[["L'idée","Le magnolia fait partie des plus vieilles fleurs du monde : il existait avant les abeilles. J'ai testé plusieurs réglages de couleurs pour qu'il ressorte sur le noir, et j'ai ajouté une texture de vinyle en fond."],
            ["La prod","Une prod courte, autour de 150 BPM. Les sons sont plutôt lumineux et ça va vite : c'est la fleur qui brille dans le noir."],
@@ -1441,6 +1441,14 @@ var PROJECTS=[
    result:"Une image chaude et granuleuse, avec de la lumière dorée dehors et du clair-obscur à l'intérieur.",
    gallery:[{src:"railroad-1.jpg",cap:"la voie ferrée"},{src:"railroad-2.jpg",cap:"la cave, à la bougie"},{src:"railroad-3.jpg",cap:"la répétition"},{src:"railroad-4.jpg",cap:"gros plan"}],
    link:"https://drive.google.com/file/d/13BKO3BFZCl2XxMyd1Vnx8W8oCln_Mec0/view?usp=sharing"},
+  {title:"L'univers de monsieur Fessol",kind:"uni",col:"#1d2421",acc:"#e8473a",cat:"Documentaire, SAE 103",year:"2026",img:"fessol-portrait.jpg",hero:"fessol-carnet.jpg",
+   blurb:"Un documentaire sur notre prof, qui dessine les musiciens en plein concert, dans le noir, pendant que tout bouge.",
+   feat:["DaVinci Resolve"],
+   brief:"Projet de la SAE 103 : réaliser un documentaire sur une personne. Nous, on a choisi notre prof, qui remplit des carnets entiers de dessins de concerts.",
+   role:"J'ai fait le montage et l'étalonnage des couleurs sur DaVinci Resolve.",
+   result:"Un portrait calme et chaleureux, qui passe de l'atelier lumineux où il parle à l'ambiance sombre et colorée des concerts qu'il dessine.",
+   gallery:[{src:"fessol-atelier.jpg",cap:"l'interview, dans l'atelier"},{src:"fessol-concert.jpg",cap:"dessiner en plein concert"},{src:"fessol-interview.jpg",cap:"assis au milieu des tables à dessin"},{src:"fessol-carnet.jpg",cap:"une double page de carnet"}],
+   link:"https://drive.google.com/file/d/13oG6A95vjw81mCBzwjKirdKg2rIdhpUQ/view?usp=sharing"},
   {title:"Au-dessus des nuages",kind:"uni",col:"#4a5670",acc:"#f4c3c0",cat:"Édition, magazine",year:"2026",img:"magazine-cover.jpg",hero:"mag-01.jpg",
    blurb:"Un magazine photo de 12 pages, en hommage au Voyageur contemplant une mer de nuages de Caspar David Friedrich.",
    feat:["Affinity"],
